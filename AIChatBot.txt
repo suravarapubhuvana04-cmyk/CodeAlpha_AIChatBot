@@ -1,0 +1,73 @@
+# Artificial Intelligence Chatbot
+
+## Overview
+
+The Artificial Intelligence Chatbot is a Java Swing application that provides interactive communication through a graphical interface. It uses a rule-based Natural Language Processing (NLP) approach to answer frequently asked questions.
+
+## Features
+
+* Interactive chatbot
+* Java Swing graphical interface
+* Rule-based NLP
+* Frequently Asked Questions (FAQ)
+* Real-time conversation
+* User-friendly interface
+
+## Technologies Used
+
+* Java
+* Java Swing
+* Object-Oriented Programming (OOP)
+* Event Handling
+
+## Project Structure
+
+```
+AIChatBot.java
+```
+
+## How to Run
+
+Compile:
+
+```bash
+javac AIChatBot.java
+```
+
+Run:
+
+```bash
+java AIChatBot
+```
+
+## Supported Questions
+
+* Greetings
+* Java
+* Artificial Intelligence
+* Machine Learning
+* OOP
+* NLP
+* Thanks
+* Goodbye
+
+## Future Enhancements
+
+* Machine Learning integration
+* API-based chatbot
+* Database support
+* Chat history
+* Voice input and output
+* Advanced NLP
+
+## Learning Outcomes
+
+* Java Swing
+* GUI development
+* Event handling
+* Rule-based chatbot development
+* Basic Natural Language Processing
+
+## Author
+
+Bhuvana Suravarapu
